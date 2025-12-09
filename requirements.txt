@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+fuzzywuzzy
+python-Levenshtein
+transformers
+sentencepiece
+qwen-vl-utils
